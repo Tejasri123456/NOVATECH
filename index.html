@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaTech Solutions | Premium Company Portfolio</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="NovaTech Solutions is a premium software, web, mobile, cloud computing, UI/UX design, and AI development agency delivering cutting-edge innovation.">
+    <meta name="keywords" content="AI development, Software Development, Web Design, Cloud Solutions, UI UX design, Tech Portfolio">
+    <meta name="author" content="NovaTech Solutions">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body class="day-mode"> <!-- JS will toggle this to night-mode dynamically based on time or preference -->
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <!-- Loading Preloader -->
+    <div id="preloader">
+        <div class="spinner-glow mb-4"></div>
+        <h4 class="fw-bold tracking-wide" style="background: var(--gradient-accent); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">NOVATECH SOLUTIONS</h4>
+        <p class="text-muted small">Loading Innovation...</p>
+    </div>
+
+    <!-- Fixed Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-premium">
+        <div class="container">
+            <a class="navbar-brand navbar-brand-logo" href="#home" id="navBrand">NovaTech</a>
+            
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" style="box-shadow: none;">
+                <span class="navbar-toggler-icon" style="filter: var(--night-mode, invert(0));"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-premium active" href="#home" id="link-home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-premium" href="#about" id="link-about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-premium" href="#services" id="link-services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-premium" href="#portfolio" id="link-portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-premium" href="#team" id="link-team">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-premium" href="#testimonials" id="link-testimonials">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-premium" href="#pricing" id="link-pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-premium" href="#contact" id="link-contact">Contact</a>
+                    </li>
+                    
+                    <!-- Live Digital Clock & Greeting Pill -->
+                    <li class="nav-item ms-lg-3 my-2 my-lg-0">
+                        <span class="navbar-clock-badge" id="navClockBadge">
+                            <i class="bi bi-clock-fill"></i>
+                            <span id="digitalClock">12:00:00 AM</span>
+                            <span class="d-none d-xl-inline">|</span>
+                            <span id="timeGreeting" class="d-none d-xl-inline">Welcome</span>
+                        </span>
+                    </li>
+                    
+                    <!-- Manual Theme Switcher -->
+                    <li class="nav-item ms-lg-2 my-2 my-lg-0">
+                        <button class="theme-toggle-btn btn-ripple" id="themeToggleBtn" aria-label="Toggle dark/light theme">
+                            <i class="bi bi-moon-stars-fill" id="themeToggleIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header id="home" class="section-hero">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6 text-center text-lg-start reveal-el">
+                    <span class="hero-tagline">Innovation Meets Intelligence</span>
+                    <h1 class="hero-title">
+                        Building Tomorrow with <br>
+                        <span class="typed-text" id="typedOutput"></span><span class="cursor" id="typedCursor">&nbsp;</span>
+                    </h1>
+                    <p class="hero-description">
+                        NovaTech Solutions empowers businesses globally by implementing state-of-the-art Web Applications, Machine Learning systems, Cloud Infrastructure, and Premium UX designs.
+                    </p>
+                    <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3">
+                        <a href="#services" class="btn btn-premium-primary btn-ripple btn-ripple-light" id="heroBtnPrimary">Explore Services</a>
+                        <a href="#contact" class="btn btn-premium-secondary btn-ripple btn-ripple-dark" id="heroBtnSecondary">Get Consultation</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal-el delay-200">
+                    <div class="hero-illustration-wrapper">
+                        <img src="assets/hero-ai.png" alt="AI Neural Network Sphere Art" class="hero-illustration" id="heroImg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. About Us Section -->
+    <section id="about" class="section-padding bg-secondary-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Who We Are</span>
+                <h2 class="section-title text-center" id="aboutTitle">About NovaTech Solutions</h2>
+                <p class="section-title-desc">We are a specialized engineering collective building robust digital systems for high-growth startups and corporate giants.</p>
+            </div>
+            
+            <div class="row gy-4 align-items-center mt-2">
+                <div class="col-lg-6 reveal-el">
+                    <h3 class="fw-bold mb-4">Pioneering Tech Solutions Since 2021</h3>
+                    <p class="text-secondary mb-4">
+                        NovaTech Solutions began with a singular vision: to translate complex software developments and emerging AI patterns into intuitive, high-performance business applications. Today, our engineering team manages end-to-end migrations, cloud scaling architectures, and custom product builds.
+                    </p>
+                    <p class="text-secondary mb-4">
+                        We pride ourselves on pixel-perfect details, clean modular source code, and responsive communication channels that make product delivery seamless and reliable.
+                    </p>
+                    
+                    <div class="row gy-3 mt-2">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-patch-check-fill text-primary" style="color: var(--color-primary); font-size: 1.25rem;"></i>
+                                <span class="fw-semibold">ISO 27001 Certified</span>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-patch-check-fill text-primary" style="color: var(--color-primary); font-size: 1.25rem;"></i>
+                                <span class="fw-semibold">99.9% Uptime SLA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="row gy-4">
+                        <div class="col-md-6 reveal-el delay-100">
+                            <div class="card-premium">
+                                <div class="about-feature-icon"><i class="bi bi-compass-fill"></i></div>
+                                <h4 class="about-feature-title">Our Mission</h4>
+                                <p class="about-feature-desc">To deliver custom technological infrastructure that unlocks scale, improves margins, and optimizes workflow efficiency.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 reveal-el delay-200">
+                            <div class="card-premium">
+                                <div class="about-feature-icon"><i class="bi bi-eye-fill"></i></div>
+                                <h4 class="about-feature-title">Our Vision</h4>
+                                <p class="about-feature-desc">To be the absolute standard in client-focused engineering agency services, leading the artificial intelligence revolution.</p>
+                            </div>
+                        </div>
+                        <div class="col-12 reveal-el delay-300">
+                            <div class="card-premium">
+                                <div class="d-flex flex-column flex-sm-row align-items-start gap-4">
+                                    <div class="about-feature-icon"><i class="bi bi-shield-check"></i></div>
+                                    <div>
+                                        <h4 class="about-feature-title">Why Choose Us?</h4>
+                                        <p class="about-feature-desc mb-0">Unlike generalist agencies, our teams consist of dedicated experts in localized fields (AI researchers, Kubernetes experts, UX architects). We don't outsource. Every line of code is produced in-house with full test coverage.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">What We Do</span>
+                <h2 class="section-title text-center" id="servicesTitle">Core Tech Competencies</h2>
+                <p class="section-title-desc">We offer end-to-end design and code execution across critical modern verticals.</p>
+            </div>
+            
+            <div class="row g-4 mt-2">
+                <!-- Service 1: AI Development -->
+                <div class="col-lg-4 col-md-6 reveal-el">
+                    <div class="card-premium">
+                        <div class="service-icon-wrapper">
+                            <i class="bi bi-cpu-fill"></i>
+                        </div>
+                        <h3 class="service-title">AI & ML Development</h3>
+                        <p class="text-secondary small mb-0">
+                            Build scalable custom LLMs, predictive neural nets, and recommendation algorithms tailored specifically to process your proprietary business datasets.
+                        </p>
+                    </div>
+                </div>
+                <!-- Service 2: Web Development -->
+                <div class="col-lg-4 col-md-6 reveal-el delay-100">
+                    <div class="card-premium">
+                        <div class="service-icon-wrapper">
+                            <i class="bi bi-code-square"></i>
+                        </div>
+                        <h3 class="service-title">Web Development</h3>
+                        <p class="text-secondary small mb-0">
+                            Performant, secure corporate websites and scalable Single Page Apps using responsive modern layouts, lightning-fast loads, and SEO configurations.
+                        </p>
+                    </div>
+                </div>
+                <!-- Service 3: Mobile Apps -->
+                <div class="col-lg-4 col-md-6 reveal-el delay-200">
+                    <div class="card-premium">
+                        <div class="service-icon-wrapper">
+                            <i class="bi bi-phone-fill"></i>
+                        </div>
+                        <h3 class="service-title">Mobile App Engineering</h3>
+                        <p class="text-secondary small mb-0">
+                            Native iOS & Android apps and Hybrid React Native / Flutter apps optimized with clean native pipelines and elegant UX animations.
+                        </p>
+                    </div>
+                </div>
+                <!-- Service 4: Cloud Solutions -->
+                <div class="col-lg-4 col-md-6 reveal-el">
+                    <div class="card-premium">
+                        <div class="service-icon-wrapper">
+                            <i class="bi bi-cloud-check-fill"></i>
+                        </div>
+                        <h3 class="service-title">Cloud Infrastructure</h3>
+                        <p class="text-secondary small mb-0">
+                            Secure your assets with AWS/GCP architecture design, automated CI/CD deployments, Docker container orchestration, and Kubernetes scaling setups.
+                        </p>
+                    </div>
+                </div>
+                <!-- Service 5: UI/UX Design -->
+                <div class="col-lg-4 col-md-6 reveal-el delay-100">
+                    <div class="card-premium">
+                        <div class="service-icon-wrapper">
+                            <i class="bi bi-vector-pen"></i>
+                        </div>
+                        <h3 class="service-title">UI/UX Design</h3>
+                        <p class="text-secondary small mb-0">
+                            Produce visual wireframes, prototypes, user journeys, and component systems focused on conversion metrics, accessibility, and clean design aesthetics.
+                        </p>
+                    </div>
+                </div>
+                <!-- Service 6: Digital Marketing -->
+                <div class="col-lg-4 col-md-6 reveal-el delay-200">
+                    <div class="card-premium">
+                        <div class="service-icon-wrapper">
+                            <i class="bi bi-bar-chart-line-fill"></i>
+                        </div>
+                        <h3 class="service-title">Digital Marketing</h3>
+                        <p class="text-secondary small mb-0">
+                            Execute targeted growth hacks, search engine marketing, semantic content optimization, and visual brand layouts to scale customer acquisition.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Portfolio Section -->
+    <section id="portfolio" class="section-padding bg-secondary-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title text-center" id="portfolioTitle">Featured Projects</h2>
+                <p class="section-title-desc">Explore visual case studies of systems designed and coded by our engineers.</p>
+            </div>
+            
+            <div class="row g-4 mt-2">
+                <!-- Portfolio 1: AI Chatbot -->
+                <div class="col-lg-4 col-md-6 reveal-el">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/portfolio-chatbot.png" alt="AI Chatbot Showcase mockup" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">Artificial Intelligence</span>
+                            <h3 class="portfolio-title">Enterprise AI Chatbot</h3>
+                            <p class="portfolio-desc">Custom LLM support agent with real-time API integrations, saving 40% support costs.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio 2: Hospital Management -->
+                <div class="col-lg-4 col-md-6 reveal-el delay-100">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/portfolio-hospital.png" alt="Hospital Management Portal mockup" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">Web Application</span>
+                            <h3 class="portfolio-title">MedTech Hub Portal</h3>
+                            <p class="portfolio-desc">HIPAA-compliant hospital management dashboard managing electronic patient records.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio 3: Expense Tracker -->
+                <div class="col-lg-4 col-md-6 reveal-el delay-200">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/portfolio-expense.png" alt="Expense Tracker Mobile UI mockup" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">Mobile Engineering</span>
+                            <h3 class="portfolio-title">Finance Expense Tracker</h3>
+                            <p class="portfolio-desc">Clean cross-platform budgeting application featuring automated bank receipt parsing.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio 4: Weather App -->
+                <div class="col-lg-4 col-md-6 reveal-el">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/portfolio-weather.png" alt="Weather Tracker App UI mockup" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">Web Service</span>
+                            <h3 class="portfolio-title">Weather Radar Pro</h3>
+                            <p class="portfolio-desc">High-speed weather application utilizing geolocation caching and dynamic map charts.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio 5: E-Commerce Website -->
+                <div class="col-lg-4 col-md-6 reveal-el delay-100">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/portfolio-ecommerce.png" alt="E-Commerce Website layout mockup" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">E-Commerce</span>
+                            <h3 class="portfolio-title">Apex Retail Platform</h3>
+                            <p class="portfolio-desc">Next.js digital storefront with stripe processing and microsecond response speeds.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portfolio 6: Student Portal -->
+                <div class="col-lg-4 col-md-6 reveal-el delay-200">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-wrapper">
+                            <img src="assets/portfolio-student.png" alt="Student LMS Dashboard mockup" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <a href="#" class="portfolio-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">Cloud Portal</span>
+                            <h3 class="portfolio-title">EduSuite LMS Portal</h3>
+                            <p class="portfolio-desc">Multi-tenant student management system with automated grade calculation pipelines.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Timeline Section -->
+    <section id="timeline" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Our Journey</span>
+                <h2 class="section-title text-center" id="timelineTitle">Company History</h2>
+                <p class="section-title-desc">A brief timeline of milestones and growth since our inception.</p>
+            </div>
+            
+            <div class="timeline-wrapper mt-4">
+                <!-- Timeline Year 2021 -->
+                <div class="timeline-item timeline-left reveal-el">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2021</span>
+                        <h3 class="timeline-title">The Foundation</h3>
+                        <p class="text-secondary small mb-0">NovaTech Solutions is established by a small group of senior software engineers and designers focused on clean product execution.</p>
+                    </div>
+                </div>
+                <!-- Timeline Year 2022 -->
+                <div class="timeline-item timeline-right reveal-el">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2022</span>
+                        <h3 class="timeline-title">Scaling Mobile & Web</h3>
+                        <p class="text-secondary small mb-0">We expanded our operations into custom iOS/Android cross-platform development and secured our first 50 corporate client agreements.</p>
+                    </div>
+                </div>
+                <!-- Timeline Year 2023 -->
+                <div class="timeline-item timeline-left reveal-el">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2023</span>
+                        <h3 class="timeline-title">Pioneering AI Integrations</h3>
+                        <p class="text-secondary small mb-0">Opened our dedicated Artificial Intelligence and Cloud-native scaling departments, focusing on custom machine learning model deployments.</p>
+                    </div>
+                </div>
+                <!-- Timeline Year 2024 -->
+                <div class="timeline-item timeline-right reveal-el">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2024</span>
+                        <h3 class="timeline-title">Global Presence & Awards</h3>
+                        <p class="text-secondary small mb-0">Established global distribution networks, expanded team headcounts to 30+, and received regional 'Best Startup Innovation' recognition.</p>
+                    </div>
+                </div>
+                <!-- Timeline Year 2025 -->
+                <div class="timeline-item timeline-left reveal-el">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2025</span>
+                        <h3 class="timeline-title">Enterprise Infrastructure</h3>
+                        <p class="text-secondary small mb-0">Partnered with multiple public institutions to transition legacy computing configurations into secure multi-region hybrid clouds.</p>
+                    </div>
+                </div>
+                <!-- Timeline Year 2026 (Present) -->
+                <div class="timeline-item timeline-right reveal-el">
+                    <div class="timeline-content">
+                        <span class="timeline-year">2026</span>
+                        <h3 class="timeline-title">Next-Gen Generative AI</h3>
+                        <p class="text-secondary small mb-0">Currently deploying complex corporate knowledge bases powered by localized LLM architectures and predictive AI tools.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Team Section -->
+    <section id="team" class="section-padding bg-secondary-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">The Experts</span>
+                <h2 class="section-title text-center" id="teamTitle">Meet Our Core Team</h2>
+                <p class="section-title-desc">Meet the engineering, design, and marketing executives driving NovaTech forward.</p>
+            </div>
+            
+            <div class="row g-4 mt-2">
+                <!-- Member 1 -->
+                <div class="col-lg-3 col-md-6 reveal-el">
+                    <div class="team-card">
+                        <div class="team-img-wrapper">
+                            <img src="assets/team-ceo.png" alt="Sarah Jenkins, CEO & Founder" class="team-img">
+                            <div class="team-socials">
+                                <a href="#" class="team-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="team-social-btn" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" class="team-social-btn" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-body">
+                            <h3 class="team-name">Sarah Jenkins</h3>
+                            <span class="team-role">CEO & Founder</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Member 2 -->
+                <div class="col-lg-3 col-md-6 reveal-el delay-100">
+                    <div class="team-card">
+                        <div class="team-img-wrapper">
+                            <img src="assets/team-cto.png" alt="David Chen, Chief Technology Officer" class="team-img">
+                            <div class="team-socials">
+                                <a href="#" class="team-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="team-social-btn" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" class="team-social-btn" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-body">
+                            <h3 class="team-name">David Chen</h3>
+                            <span class="team-role">CTO</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Member 3 -->
+                <div class="col-lg-3 col-md-6 reveal-el delay-200">
+                    <div class="team-card">
+                        <div class="team-img-wrapper">
+                            <img src="assets/team-cdo.png" alt="Elena Rostova, Lead UI/UX Designer" class="team-img">
+                            <div class="team-socials">
+                                <a href="#" class="team-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="team-social-btn" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+                                <a href="#" class="team-social-btn" aria-label="Figma"><i class="bi bi-figma"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-body">
+                            <h3 class="team-name">Elena Rostova</h3>
+                            <span class="team-role">Lead UI/UX Designer</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Member 4 -->
+                <div class="col-lg-3 col-md-6 reveal-el delay-300">
+                    <div class="team-card">
+                        <div class="team-img-wrapper">
+                            <img src="assets/team-cmo.png" alt="Marcus Vance, Head of Marketing" class="team-img">
+                            <div class="team-socials">
+                                <a href="#" class="team-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" class="team-social-btn" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" class="team-social-btn" aria-label="Medium"><i class="bi bi-medium"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-body">
+                            <h3 class="team-name">Marcus Vance</h3>
+                            <span class="team-role">Head of Marketing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Testimonials Section -->
+    <section id="testimonials" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Reviews</span>
+                <h2 class="section-title text-center" id="testimonialsTitle">What Clients Say</h2>
+                <p class="section-title-desc">Real testimonials from engineering clients who scaled their software products with us.</p>
+            </div>
+            
+            <div class="row mt-2">
+                <div class="col-12 reveal-el">
+                    <!-- Bootstrap Carousel -->
+                    <div id="testimonialCarousel" class="carousel slide testimonials-slider" data-bs-ride="carousel" data-bs-interval="6000">
+                        <!-- Indicators -->
+                        <div class="carousel-indicators carousel-indicators-custom">
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+                        
+                        <div class="carousel-inner text-center">
+                            <!-- Testimonial 1 -->
+                            <div class="carousel-item active">
+                                <div class="testimonial-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "NovaTech Solutions redesigned our e-commerce checkout flow and migrated our systems to AWS. The load speed improved by 60%, and our team saw immediate sales conversions rise by 12% in the first month. Excellent code execution."
+                                </blockquote>
+                                <div class="d-flex flex-column align-items-center">
+                                    <!-- Using initials avatar in CSS or default font -->
+                                    <div class="fw-bold testimonial-client-name">Alexander Wright</div>
+                                    <div class="testimonial-client-company">VP of Product, RetailCorp</div>
+                                </div>
+                            </div>
+                            <!-- Testimonial 2 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "Their artificial intelligence consultants integrated custom ML pipelines with our internal customer database. The speed and quality of delivery were exemplary. NovaTech is definitely our go-to code partner."
+                                </blockquote>
+                                <div class="d-flex flex-column align-items-center">
+                                    <div class="fw-bold testimonial-client-name">Clarissa Mendez</div>
+                                    <div class="testimonial-client-company">CTO, HealthFlow Inc</div>
+                                </div>
+                            </div>
+                            <!-- Testimonial 3 -->
+                            <div class="carousel-item">
+                                <div class="testimonial-rating">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                </div>
+                                <blockquote class="testimonial-quote">
+                                    "Professionalism at its finest. From wireframes to Figma designs and final Bootstrap implementations, the attention to detail, code structure, and customer-first support made our partnership highly successful."
+                                </blockquote>
+                                <div class="d-flex flex-column align-items-center">
+                                    <div class="fw-bold testimonial-client-name">Jonathan Hayes</div>
+                                    <div class="testimonial-client-company">Founder, FinVelo Startup</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Pricing Plans Section -->
+    <section id="pricing" class="section-padding bg-secondary-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Pricing Models</span>
+                <h2 class="section-title text-center" id="pricingTitle">Transparent Plans</h2>
+                <p class="section-title-desc">Choose a service tier tailored directly to your engineering scope.</p>
+            </div>
+            
+            <div class="row g-4 mt-2">
+                <!-- Plan 1: Starter -->
+                <div class="col-lg-4 col-md-6 reveal-el">
+                    <div class="pricing-card">
+                        <h3 class="pricing-title">Starter Pack</h3>
+                        <div class="pricing-price">$1,499<span> / project</span></div>
+                        <p class="text-secondary small mb-4">Perfect for landing pages, simple portfolios, and visual prototypes.</p>
+                        <hr class="my-4 text-muted">
+                        <ul class="pricing-features-list">
+                            <li><i class="bi bi-check-circle-fill"></i> Responsive UI/UX Layout</li>
+                            <li><i class="bi bi-check-circle-fill"></i> HTML, CSS, JavaScript Build</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Basic SEO Optimization</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 1 Month Post-Launch Support</li>
+                            <li class="disabled"><i class="bi bi-x-circle-fill"></i> Customized AI Integration</li>
+                            <li class="disabled"><i class="bi bi-x-circle-fill"></i> Multi-Cloud Deployment</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-premium-secondary btn-ripple btn-ripple-dark w-100" id="pricingBtnStarter">Get Started</a>
+                    </div>
+                </div>
+                <!-- Plan 2: Professional -->
+                <div class="col-lg-4 col-md-6 reveal-el delay-100">
+                    <div class="pricing-card premium-featured">
+                        <h3 class="pricing-title">Professional</h3>
+                        <div class="pricing-price">$3,999<span> / project</span></div>
+                        <p class="text-secondary small mb-4">Ideal for scaling businesses needing custom database dashboards and APIs.</p>
+                        <hr class="my-4 text-muted">
+                        <ul class="pricing-features-list">
+                            <li><i class="bi bi-check-circle-fill"></i> Everything in Starter</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Custom Interactive Dashboards</li>
+                            <li><i class="bi bi-check-circle-fill"></i> API Integrations & Database</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Cloud Deployments (AWS/GCP)</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 3 Months Post-Launch Support</li>
+                            <li class="disabled"><i class="bi bi-x-circle-fill"></i> Proprietary LLM Custom Training</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-premium-primary btn-ripple btn-ripple-light w-100" id="pricingBtnPro">Choose Professional</a>
+                    </div>
+                </div>
+                <!-- Plan 3: Enterprise -->
+                <div class="col-lg-4 col-md-6 offset-md-3 offset-lg-0 reveal-el delay-200">
+                    <div class="pricing-card">
+                        <h3 class="pricing-title">Enterprise</h3>
+                        <div class="pricing-price">$8,999<span> / project</span></div>
+                        <p class="text-secondary small mb-4">Dedicated setups featuring LLM customization, automated Devops, and SLAs.</p>
+                        <hr class="my-4 text-muted">
+                        <ul class="pricing-features-list">
+                            <li><i class="bi bi-check-circle-fill"></i> Everything in Professional</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Custom AI & LLM Training</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Kubernetes Scaling Config</li>
+                            <li><i class="bi bi-check-circle-fill"></i> High-End Pen Testing & Security</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 1 Year Support SLA</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Full Source Ownership</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-premium-secondary btn-ripple btn-ripple-dark w-100" id="pricingBtnEnterprise">Consult Enterprise</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Achievement Counter Section -->
+    <section class="section-achievements text-center" id="countersSection">
+        <div class="container">
+            <div class="row gy-5">
+                <!-- Counter 1 -->
+                <div class="col-md-3 col-6">
+                    <span class="counter-num" id="counterProjects" data-target="450">0</span>
+                    <span class="counter-label">Projects Completed</span>
+                </div>
+                <!-- Counter 2 -->
+                <div class="col-md-3 col-6">
+                    <span class="counter-num" id="counterClients" data-target="120">0</span>
+                    <span class="counter-label">Happy Clients</span>
+                </div>
+                <!-- Counter 3 -->
+                <div class="col-md-3 col-6">
+                    <span class="counter-num" id="counterAwards" data-target="15">0</span>
+                    <span class="counter-label">Awards Won</span>
+                </div>
+                <!-- Counter 4 -->
+                <div class="col-md-3 col-6">
+                    <span class="counter-num" id="counterCountries" data-target="25">0</span>
+                    <span class="counter-label">Countries Served</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FAQ Section -->
+    <section class="section-padding" id="faq">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">FAQ</span>
+                <h2 class="section-title text-center" id="faqTitle">Frequently Asked Questions</h2>
+                <p class="section-title-desc">Quick answers about our workflow, technology, and commercial policies.</p>
+            </div>
+            
+            <div class="accordion accordion-premium mt-4" id="faqAccordion">
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                            What technologies does NovaTech specialize in?
+                        </button>
+                    </h3>
+                    <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            We specialize in modern JavaScript frameworks (Vite, React, Next.js), backend systems (Node, Python), mobile systems (React Native, Flutter), cloud scaling (AWS, GCP, Kubernetes), and custom AI model pipelines (HuggingFace, PyTorch, OpenAI APIs).
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            How long does a typical professional web app take?
+                        </button>
+                    </h3>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Depending on complexity, wireframes and layout coding take 2 to 3 weeks. Full integrations, testing pipelines, and API setups typically complete in 4 to 8 weeks.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Do we get full ownership of the source code?
+                        </button>
+                    </h3>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes, absolutely. Once final delivery balances are settled, all repositories, cloud structures, assets, and licensing rights are transferred directly to your organization.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            How does the Day and Night theme switch work?
+                        </button>
+                    </h3>
+                    <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Our system monitors your system clock. Between 6:00 AM and 5:59 PM, it defaults to a clean business Day mode. Between 6:00 PM and 5:59 AM, it dynamically transforms to a premium dark neon Night theme. You can override this behavior at any time using the theme toggle in the header navbar.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            Do you provide hosting and post-launch support?
+                        </button>
+                    </h3>
+                    <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes. We assist in selecting hosting environments (Vercel, AWS, custom VPCs) and provide support cycles in our plans to address visual revisions, optimization updates, or bug fixes.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Contact Section -->
+    <section id="contact" class="section-padding bg-secondary-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title text-center" id="contactTitle">Contact Our Engineers</h2>
+                <p class="section-title-desc">Submit details below and a senior developer will respond within 12 hours.</p>
+            </div>
+            
+            <div class="row g-5 mt-2">
+                <!-- Info Column -->
+                <div class="col-lg-5 reveal-el">
+                    <h3 class="fw-bold mb-4">Headquarters Details</h3>
+                    <p class="text-secondary mb-4">Interested in partner programming or hiring our engineering team? Visit our office or connect directly via phone and email lines.</p>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                        <div>
+                            <h4 class="contact-info-title">Office Location</h4>
+                            <p class="contact-info-content mb-0">100 Tech Plaza, Suite 400, Silicon Valley, CA 94016</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="bi bi-telephone-fill"></i></div>
+                        <div>
+                            <h4 class="contact-info-title">Phone Contact</h4>
+                            <p class="contact-info-content mb-0">+1 (555) 304-9800</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+                        <div>
+                            <h4 class="contact-info-title">Email Direct</h4>
+                            <p class="contact-info-content mb-0">connect@novatechsolutions.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Form Column -->
+                <div class="col-lg-7 reveal-el delay-200">
+                    <form class="form-premium card-premium" id="contactForm" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="formName">Full Name</label>
+                                <input type="text" class="form-control" id="formName" placeholder="John Doe" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="formEmail">Email Address</label>
+                                <input type="email" class="form-control" id="formEmail" placeholder="john@example.com" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="formPhone">Phone Number</label>
+                                <input type="tel" class="form-control" id="formPhone" placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="col-12">
+                                <label for="formMessage">Your Message</label>
+                                <textarea class="form-control" id="formMessage" rows="5" placeholder="Tell us about your project requirements..." required></textarea>
+                            </div>
+                            <div class="col-12 text-end">
+                                <button type="submit" class="btn btn-premium-primary btn-ripple btn-ripple-light" id="submitFormBtn">Send Message <i class="bi bi-send-fill ms-2"></i></button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map Placeholder -->
+            <div class="row mt-5">
+                <div class="col-12 reveal-el">
+                    <div class="map-placeholder-card">
+                        <!-- Standard embedded map covering Silicon Valley -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d101379.8824177579!2d-122.0163351980838!3d37.332004523363385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3000!2d-122.0308!3d37.3318!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+                            class="map-iframe" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade" 
+                            title="Silicon Valley Office Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Footer -->
+    <footer class="footer-premium">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Branding -->
+                <div class="col-lg-4 col-md-6">
+                    <a href="#home" class="footer-logo">NovaTech</a>
+                    <p class="footer-desc">Building tomorrow's digital infrastructure with advanced artificial intelligence, containerized cloud engineering, and high-performance user interfaces.</p>
+                    <div class="footer-social-links">
+                        <a href="#" class="footer-social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="footer-social-icon" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="footer-social-icon" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="#" class="footer-social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <h4 class="footer-heading">Our Services</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#services">AI & ML Dev</a></li>
+                        <li><a href="#services">Web Applications</a></li>
+                        <li><a href="#services">Mobile Engineering</a></li>
+                        <li><a href="#services">Cloud Integrations</a></li>
+                        <li><a href="#services">UI/UX Architecture</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading">Newsletter</h4>
+                    <p class="small text-muted mb-3">Subscribe to receive monthly engineering briefs and product updates.</p>
+                    <form class="newsletter-form input-group" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                        <input type="email" class="form-control" placeholder="Your Email" aria-label="Subscriber Email" required>
+                        <button class="btn btn-premium-primary btn-ripple btn-ripple-light" type="submit" aria-label="Subscribe"><i class="bi bi-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Bottom Copyright -->
+            <div class="footer-bottom text-center">
+                <p class="mb-0">&copy; 2026 NovaTech Solutions. All rights reserved. Built with Bootstrap 5 and Pure JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTopBtn" aria-label="Back to Top">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- Bootstrap 5 Bundle JS (Includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
